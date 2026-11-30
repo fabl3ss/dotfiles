@@ -1,0 +1,53 @@
+{
+  "lastChangelogVersion": "1.7.0",
+  "defaultProvider": "openai-codex",
+  "defaultModel": "gpt-6.1-sol",
+  "compaction": {
+    "enabled": true,
+    "reserveTokens": 16384,
+    "keepRecentTokens": 20000,
+    "modelOverrides": {
+      "openai-codex/gpt-6.1-sol": {
+        "reserveTokens": 300000,
+        "keepRecentTokens": 32000
+      },
+      "claude-code/claude-opus-5-5": {
+        "reserveTokens": 800000,
+        "keepRecentTokens": 32000
+      }
+    }
+  },
+  "observational-memory": {
+    "passive": true,
+    "compactionCatchUpMaxChunks": 0,
+    "compactAfterTokensMode": "ratio",
+    "compactAfterTokensRatio": 0.35,
+    "compactionSummaryMaxTokens": 8000,
+    "compactionMaxRetainedTokens": 64000,
+    "observerChunkMaxTokens": 32000,
+    "workerMemoryMaxTokens": 8000,
+    "observeAfterTokens": 12000,
+    "reflectAfterTokens": 48000,
+    "agentMaxTurns": 4,
+    "agentMaxTokens": 4096,
+    "consolidateWhenIdle": true,
+    "showWorkerNotifications": false,
+    "debugLog": false
+  },
+  "terminal": {
+    "showTerminalProgress": true
+  },
+  "packages": [
+    "npm:@narumitw/pi-btw",
+    {
+      "source": "npm:@earendil-works/pi-voice",
+      "extensions": []
+    },
+    "npm:pi-slate"
+  ],
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:@narumitw/pi-btw\",\"scope\":\"user\"}": "0.65.0",
+    "{\"source\":\"npm:pi-slate\",\"scope\":\"user\"}": "0.4.2"
+  },
+  "theme": "system"
+}

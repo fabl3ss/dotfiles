@@ -1,0 +1,29 @@
+# Dependencies and generated editor files
+**/node_modules/
+**/__pycache__/
+*.pyc
+nvim/plugin/packer_compiled.lua
+.DS_Store
+
+# Local configuration, credentials, and runtime data
+.env
+.env.*
+*.local
+*.local.*
+*.log
+*.bak
+*.before.*
+**/auth.json
+**/mcp.json
+**/models.json
+**/models-store.json
+**/sessions/
+**/install/
+**/npm/
+**/vendor/
+coc/memos.json
+mc/panels.ini
+pi/agent/model-menu.json
+pi/agent/skills/
+pi/agent/AGENTS.md
+pi/agent/extensions/**/settings.before.json

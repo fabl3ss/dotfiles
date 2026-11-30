@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "surfaces": [
+    "header",
+    "footer",
+    "editor",
+    "sidebar",
+    "tool-cards",
+    "transcript"
+  ],
+  "composerMetadata": "standard",
+  "focused": false,
+  "footer": "standard",
+  "density": "compact",
+  "sidebarSections": {
+    "mcp": false,
+    "skills": false,
+    "prompts": false
+  },
+  "progress": "cylon-scanner"
+}

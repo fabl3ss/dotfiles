@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "backend": {
+    "type": "transcribe-cpp"
+  },
+  "shortcut": "ctrl+alt+v",
+  "preferredLanguages": [
+    "en",
+    "ru"
+  ],
+  "transcriptionLanguage": "auto",
+  "chineseOutput": "simplified",
+  "microphone": {
+    "type": "system-default"
+  },
+  "voiceActivityDetection": true,
+  "longformChunking": true,
+  "model": {
+    "source": "catalog",
+    "id": "parakeet-ultra"
+  }
+}
