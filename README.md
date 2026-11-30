@@ -1,6 +1,6 @@
 # Dotfiles
 
-Portable snapshots of my terminal, shell, Neovim, window-manager, and Pi settings.
+Portable snapshots of my terminal, shell, Neovim, and Pi settings.
 Review files before installing them. These are sanitized snapshots, not a full
 backup of the live machine. No automatic installer is provided.
 
@@ -8,13 +8,13 @@ backup of the live machine. No automatic installer is provided.
 
 | Repository | Local destination |
 | --- | --- |
-| `.zshrc`, `.zprofile`, `.tmux.conf`, `.skhdrc`, `.yabairc` | `$HOME/` |
+| `.zshrc`, `.zprofile`, `.tmux.conf` | `$HOME/` |
 | `alacritty/alacritty.toml` | `~/.config/alacritty/alacritty.toml` |
 | `nvim/` | `~/.config/nvim/` |
 | `tmux/tmux.conf` | `~/.config/tmux/tmux.conf` |
 | `mc/ini` | `~/.config/mc/ini` |
 | `coc/extensions/package.json` | `~/.config/coc/extensions/package.json` |
-| `neofetch/`, `spacebar/` | Matching directories under `~/.config/` |
+| `neofetch/` | `~/.config/neofetch/` |
 | `pi/agent/` | `~/.pi/agent/` |
 
 The older Alacritty YAML files remain for reference. Current Alacritty uses TOML.
